@@ -1,7 +1,7 @@
 import { LATEST_VERSION, LATEST_DESKTOP_VERSION, LATEST_DESKTOP_DOWNLOAD_URL } from './global';
 
 const header = {
-  title: 'The best free & open source container tools',
+  title: 'I have made some changes to show this works',
   subtitle:
     'Manage containers, pods, and images with Podman. Seamlessly work with containers and Kubernetes from your local environment.',
   image: {
