@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[68599],{51549:e=>{e.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-2/blogs/tags/docker-compose/page/2","page":2,"postsPerPage":10,"totalPages":2,"totalCount":16,"previousPage":"/podman.io/pr-preview/pr-2/blogs/tags/docker-compose","blogDescription":"Blog","blogTitle":"Blog"}')}}]);

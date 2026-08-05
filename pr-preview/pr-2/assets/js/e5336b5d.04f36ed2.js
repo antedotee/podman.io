@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[93958],{80485:e=>{e.exports=JSON.parse('{"label":"dependency-management","permalink":"/podman.io/pr-preview/pr-2/blogs/tags/dependency-management","allTagsPath":"/podman.io/pr-preview/pr-2/blogs/tags","count":2}')}}]);

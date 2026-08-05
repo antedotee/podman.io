@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[85530],{63181:e=>{e.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-2/blogs/tags/security","page":1,"postsPerPage":10,"totalPages":1,"totalCount":5,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

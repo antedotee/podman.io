@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[35911],{2212:p=>{p.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-2/blogs/tags/hpc","page":1,"postsPerPage":10,"totalPages":10,"totalCount":93,"nextPage":"/podman.io/pr-preview/pr-2/blogs/tags/hpc/page/2","blogDescription":"Blog","blogTitle":"Blog"}')}}]);

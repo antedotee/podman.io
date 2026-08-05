@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[52614],{95756:p=>{p.exports=JSON.parse('{"label":"cri-o","permalink":"/podman.io/pr-preview/pr-2/blogs/tags/cri-o","allTagsPath":"/podman.io/pr-preview/pr-2/blogs/tags","count":1}')}}]);

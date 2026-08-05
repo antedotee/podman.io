@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[92900],{72017:p=>{p.exports=JSON.parse('{"label":"go","permalink":"/podman.io/pr-preview/pr-2/blogs/tags/go","allTagsPath":"/podman.io/pr-preview/pr-2/blogs/tags","count":5}')}}]);

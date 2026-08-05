@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[13965],{26863:o=>{o.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-2/blogs/tags/microsoft","page":1,"postsPerPage":10,"totalPages":1,"totalCount":6,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

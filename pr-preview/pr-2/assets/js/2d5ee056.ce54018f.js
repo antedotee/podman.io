@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[60098],{78425:o=>{o.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-2/blogs/tags/bioinformatics","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);
