@@ -1,0 +1,36 @@
+name: PR Preview Cleanup
+
+on:
+  pull_request_target:
+    types: [closed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages-preview
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout gh-pages
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+
+      - name: Remove preview
+        env:
+          PR: ${{ github.event.number }}
+        run: |
+          dir="pr-preview/pr-$PR"
+          if [ ! -d "$dir" ]; then
+            echo "No preview at $dir, nothing to clean up."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -rq "$dir"
+          git commit -m "chore: remove website preview for PR #$PR"
+          git push
