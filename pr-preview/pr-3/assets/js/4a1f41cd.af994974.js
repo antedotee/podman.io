@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[5290],{53638:a=>{a.exports=JSON.parse('{"label":"GitLab","permalink":"/pr-preview/pr-3/blogs/tags/git-lab","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":2}')}}]);

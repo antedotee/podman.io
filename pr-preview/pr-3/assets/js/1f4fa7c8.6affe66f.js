@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[681],{6661:e=>{e.exports=JSON.parse('{"label":"docker compose","permalink":"/pr-preview/pr-3/blogs/tags/docker-compose","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":16}')}}]);

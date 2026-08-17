@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[9683],{8712:p=>{p.exports=JSON.parse('{"label":"openstack","permalink":"/pr-preview/pr-3/blogs/tags/openstack","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":3}')}}]);

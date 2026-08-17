@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[71683],{97960:p=>{p.exports=JSON.parse('{"label":"sudo","permalink":"/pr-preview/pr-3/blogs/tags/sudo","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":8}')}}]);

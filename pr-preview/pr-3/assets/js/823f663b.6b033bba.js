@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[98207],{21898:a=>{a.exports=JSON.parse('{"label":"netavark","permalink":"/pr-preview/pr-3/blogs/tags/netavark","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":2}')}}]);

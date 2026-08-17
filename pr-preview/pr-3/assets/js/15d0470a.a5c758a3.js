@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[60176],{19212:a=>{a.exports=JSON.parse('{"label":"bioinformatics","permalink":"/pr-preview/pr-3/blogs/tags/bioinformatics","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":1}')}}]);

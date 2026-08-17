@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[21270],{91951:e=>{e.exports=JSON.parse('{"permalink":"/pr-preview/pr-3/release/page/2","page":2,"postsPerPage":10,"totalPages":3,"totalCount":26,"previousPage":"/pr-preview/pr-3/release","nextPage":"/pr-preview/pr-3/release/page/3","blogDescription":"Blog","blogTitle":"Blog"}')}}]);
