@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[23736],{72721:e=>{e.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-4/blogs/tags/mac-os","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

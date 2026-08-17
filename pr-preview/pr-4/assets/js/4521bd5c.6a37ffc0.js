@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[85258],{29429:a=>{a.exports=JSON.parse('{"label":"aardvark-dns","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/aardvark-dns","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":2}')}}]);

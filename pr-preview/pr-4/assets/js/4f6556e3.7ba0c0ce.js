@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[11020],{42243:o=>{o.exports=JSON.parse('{"permalink":"/podman.io/pr-preview/pr-4/blogs/tags/boot-2-podman","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

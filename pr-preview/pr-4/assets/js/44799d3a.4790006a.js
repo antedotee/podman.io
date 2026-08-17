@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[58900],{80065:a=>{a.exports=JSON.parse('{"label":"syscall","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/syscall","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":1}')}}]);

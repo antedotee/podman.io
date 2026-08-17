@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[22503],{23061:p=>{p.exports=JSON.parse('{"label":"systemd","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/systemd","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":7}')}}]);

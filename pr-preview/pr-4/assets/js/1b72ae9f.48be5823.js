@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[8672],{40329:p=>{p.exports=JSON.parse('{"label":"skopeo","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/skopeo","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":3}')}}]);

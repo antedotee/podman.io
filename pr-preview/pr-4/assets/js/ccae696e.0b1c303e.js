@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[66854],{79840:a=>{a.exports=JSON.parse('{"label":"images","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/images","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":47}')}}]);

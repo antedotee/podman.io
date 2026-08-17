@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[58090],{29541:p=>{p.exports=JSON.parse('{"label":"open source","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/open-source","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":1}')}}]);

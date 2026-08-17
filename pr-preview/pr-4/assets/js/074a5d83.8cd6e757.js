@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[77825],{65945:a=>{a.exports=JSON.parse('{"label":"debian","permalink":"/podman.io/pr-preview/pr-4/blogs/tags/debian","allTagsPath":"/podman.io/pr-preview/pr-4/blogs/tags","count":1}')}}]);
