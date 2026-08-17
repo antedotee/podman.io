@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[19338],{96024:a=>{a.exports=JSON.parse('{"label":"golang","permalink":"/pr-preview/pr-3/blogs/tags/golang","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":1}')}}]);

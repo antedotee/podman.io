@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[38222],{1816:a=>{a.exports=JSON.parse('{"label":"multiarch","permalink":"/pr-preview/pr-3/blogs/tags/multiarch","allTagsPath":"/pr-preview/pr-3/blogs/tags","count":2}')}}]);

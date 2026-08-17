@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[49335],{29762:e=>{e.exports=JSON.parse('{"permalink":"/pr-preview/pr-3/blogs/tags/rename","page":1,"postsPerPage":10,"totalPages":1,"totalCount":9,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

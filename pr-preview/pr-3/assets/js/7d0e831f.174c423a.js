@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[44241],{72762:e=>{e.exports=JSON.parse('{"permalink":"/pr-preview/pr-3/blogs/tags/aardvark-dns","page":1,"postsPerPage":10,"totalPages":1,"totalCount":2,"blogDescription":"Blog","blogTitle":"Blog"}')}}]);

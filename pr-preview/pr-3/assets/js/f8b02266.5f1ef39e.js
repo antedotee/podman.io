@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[24083],{46515:e=>{e.exports=JSON.parse('{"permalink":"/pr-preview/pr-3/blogs/tags/mac","page":1,"postsPerPage":10,"totalPages":6,"totalCount":56,"nextPage":"/pr-preview/pr-3/blogs/tags/mac/page/2","blogDescription":"Blog","blogTitle":"Blog"}')}}]);

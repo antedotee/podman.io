@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkpodman=self.webpackChunkpodman||[]).push([[70993],{76592:e=>{e.exports=JSON.parse('{"permalink":"/pr-preview/pr-3/blogs/tags/buildah/page/5","page":5,"postsPerPage":10,"totalPages":5,"totalCount":47,"previousPage":"/pr-preview/pr-3/blogs/tags/buildah/page/4","blogDescription":"Blog","blogTitle":"Blog"}')}}]);
