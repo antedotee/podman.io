@@ -24,7 +24,7 @@ const operatingSystemData = [
       path: `https://github.com/podman-container-tools/podman/releases/download/v${LATEST_VERSION}/podman-installer-windows-arm64.msi`,
     },
     other: {
-      path: 'docs/installation',
+      path: '/downloads',
       text: 'Other Install Options',
     },
   },
@@ -44,26 +44,26 @@ const operatingSystemData = [
       path: `https://github.com/podman-container-tools/podman/releases/download/v${LATEST_VERSION}/podman-installer-macos-arm64.pkg`,
     },
     other: {
-      path: 'docs/installation',
+      path: '/downloads',
       text: 'Other Install Options',
     },
   },
   {
     id: 'linux',
     preferred: {
-      title: 'Podman CLI for Linux',
-      subtitle: `Podman Engine v${LATEST_VERSION}`,
-      icon: 'material-symbols:terminal-rounded',
-      path: `docs/installation#installing-on-linux`,
-    },
-    alt: {
       title: 'Podman Desktop for Linux',
       subtitle: `Flatpak v-${LATEST_DESKTOP_VERSION}`,
       icon: 'fa-brands:linux',
       path: `https://github.com/podman-desktop/podman-desktop/releases/download/v${LATEST_DESKTOP_VERSION}/podman-desktop-${LATEST_DESKTOP_VERSION}.flatpak`,
     },
+    alt: {
+      title: 'Podman CLI for Linux',
+      subtitle: `Podman Engine v${LATEST_VERSION}`,
+      icon: 'material-symbols:terminal-rounded',
+      path: `/docs/installation#installing-on-linux`,
+    },
     other: {
-      path: 'docs/installation',
+      path: '/downloads',
       text: 'Other Install Options',
     },
   },

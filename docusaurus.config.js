@@ -81,6 +81,7 @@ const config = {
         items: [
           { to: 'features', label: 'Features', position: 'right' },
           { to: 'get-started', label: 'Get Started', position: 'right' },
+          { to: 'downloads', label: 'Downloads', position: 'right' },
           { to: 'community', label: 'Community', position: 'right' },
           {
             to: 'https://blog.podman.io',
@@ -109,6 +110,10 @@ const config = {
           {
             title: 'Docs',
             items: [
+              {
+                label: 'Downloads',
+                to: 'downloads',
+              },
               {
                 label: 'Installation Instructions',
                 to: 'docs/installation',
