@@ -30,7 +30,7 @@ const TextBox = ({ grid, display, layout, title, description }: PageHeaderProps)
   return (
     <div className={`${grid} ${display} ${layout}`}>
       <h1 className="mb-6 max-w-sm text-purple-700 dark:text-purple-500 lg:max-w-lg ">{title}</h1>
-      <Markdown text={description} styles="leading-relaxed" />
+      <Markdown text={description} styles="max-w-2xl leading-relaxed" />
     </div>
   );
 };
@@ -43,7 +43,7 @@ const Image = ({
 }: ImageSectionProps) => {
   return (
     <div>
-      <img src={image.path} alt={image.alt} className={`${grid} ${display} ${layout}`} />
+      <img src={image.path} alt={image.alt} className={`w-full ${grid} ${display} ${layout}`} />
     </div>
   );
 };
@@ -87,15 +87,14 @@ function PageHeader({ title, description, image, lightColor = 'white', darkColor
       <div className="bg-gradient-to-r  from-blue-500 to-purple-700 dark:from-blue-700 dark:to-purple-900 lg:pt-8">
         <WaveBorder />
       </div>
-      <div className="container flex flex-col md:flex-row justify-around">
-        <div>
+      <div className="container flex flex-col md:flex-row md:items-center md:justify-between md:gap-12">
+        <div className="min-w-0 flex-1">
           <TextBox title={title} description={description} layout="mt-12 lg:mt-0 mb-8" />
           <Instructions instructions={instructions} />
         </div>
-        <div className="w-[50%] ml-24">
-          <PageHeaderSupplementalInfo basicResources={basicResources} />
+        <div className={basicResources ? 'w-full md:w-1/2' : 'mt-4 w-full max-w-lg shrink-0 md:mt-0 md:w-2/5'}>
+          <PageHeaderSupplementalInfo basicResources={basicResources} image={image} />
         </div>
-
       </div>
     </header>
   );
