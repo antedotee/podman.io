@@ -10,7 +10,7 @@ jobs:
   setup_and_build:
     uses: ./.github/workflows/setup_and_build.yml
     with:
-      base_url: /pr-preview/pr-${{ github.event.number }}/
+      base_url: /podman.io/pr-preview/pr-${{ github.event.number }}/
   test:
     needs: setup_and_build
     runs-on: ubuntu-latest

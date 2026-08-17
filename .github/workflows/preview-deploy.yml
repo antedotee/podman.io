@@ -84,7 +84,7 @@ jobs:
           REPO: ${{ github.repository }}
           PR: ${{ steps.pr.outputs.number }}
           MARKER: '<!-- pr-preview-link -->'
-          SITE: https://podman.io
+          SITE: https://antedotee.github.io/podman.io
         run: |
           body=$(gh pr view "$PR" --repo "$REPO" --json body --jq '.body')
           case "$body" in
